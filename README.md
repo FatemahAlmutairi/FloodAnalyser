@@ -1,21 +1,46 @@
-# Next.js template
+# Flood Risk Assessment Platform
 
-This is a Next.js template with shadcn/ui.
+A web app for flood risk analysis using coordinates or AI image analysis with Google Gemini 2.0 Flash.
 
-## Adding components
+## Quick Start
 
-To add components to your app, run the following command:
+### Prerequisites
+* Node.js 18+
+* Python 3.8+
+* Google Gemini API Key
 
-```bash
-npx shadcn@latest add button
-```
 
-This will place the ui components in the `components` directory.
+---
 
-## Using components
+## Features
 
-To use the components in your app, import them as follows:
+* **Coordinate Analysis:** Enter lat/lng for flood risk assessment
+* **Image Analysis:** Upload terrain images for AI-powered risk evaluation
+* **Risk Levels:** Low, Medium, High, Very High with color coding
+* **Smart Recommendations:** Get actionable flood prevention tips
+* **Elevation & Distance:** Shows elevation and distance from water bodies
 
-```tsx
-import { Button } from "@/components/ui/button";
-```
+---
+
+## Tech Stack
+
+### Frontend
+* Next.js 15.4.5
+* React 19
+* TypeScript
+* Tailwind CSS 4
+* Radix UI
+
+### Backend
+* FastAPI (Python)
+* Google Gemini 2.0 Flash
+* Pillow (image processing)
+* Pydantic
+
+---
+
+## 📄 License
+
+MIT
+
+*Built while learning Next.js + FastAPI + Gemini AI. Works fine.*
