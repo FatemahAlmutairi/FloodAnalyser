@@ -38,7 +38,7 @@ export default function Page() {
   const [aiAnalysis, setAiAnalysis] = useState<string>("");
 const [floodRisk, setFloodRisk] = useState<FloodRiskData | null>(null);
 
-  const API_BASE_URL = 'https://floodanalyser.onrender.com'
+  const API_BASE_URL = 'http://localhost:8001'
 
   const callAPI = async (endpoint: string, data: any) => {
   const response = await fetch(`${API_BASE_URL}${endpoint}`, {
